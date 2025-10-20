@@ -1,0 +1,2 @@
+--this script has a lot of options, in the legit area, set smoothness to 1 and you won't be missing
+--credits: @spookyrev or @revvwar
